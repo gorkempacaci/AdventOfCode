@@ -1,0 +1,16 @@
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/proj10
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/input.txt
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/proj10.deps.json
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/proj10.runtimeconfig.json
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/proj10.dll
+/Users/gorkem.pacaci/git/AoC24/day10/bin/Debug/net8.0/proj10.pdb
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.AssemblyInfoInputs.cache
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.AssemblyInfo.cs
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.csproj.CoreCompileInputs.cache
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.sourcelink.json
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.dll
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/refint/proj10.dll
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.pdb
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/proj10.genruntimeconfig.cache
+/Users/gorkem.pacaci/git/AoC24/day10/obj/Debug/net8.0/ref/proj10.dll
