@@ -13,12 +13,12 @@ q_to_var([C|Cs], [P|Ps]) :-
 barcode_pattern([], _, _).
 barcode_pattern([C|Bs], Pattern, [C]) :-
     barcode_pattern(Bs, Pattern, Pattern).
-barcode_pattern([C|Bs], Pattern, [C,C2|Ps]) :-
-    barcode_pattern(Bs, Pattern, [C2|Ps]).
+barcode_pattern([C|Bs], Pattern, [C|Ps]) :-
+    barcode_pattern(Bs, Pattern, Ps).
 
 line_patternlength(Line, Length) :-
     q_to_var(Line, VarLine),
-    barcode_pattern(VarLine, Pattern, Pattern), !,
+    barcode_pattern(VarLine, Pattern, Pattern),
     length(Pattern, Length).
 
 main :-
@@ -31,5 +31,3 @@ main :-
     write(part2:OneLength), nl.
 
 :- initialization(main, main).
-
-    
