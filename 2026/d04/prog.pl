@@ -1,6 +1,5 @@
 % runs on SWI-Prolog
-:- use_module(library(dcg/basics)).
-:- use_module(library(clpfd)).
+:- use_module(helpers).
 
 file([L|Ls]) --> string_without("\n", Codes), "\n", {string_codes(S, Codes), string_chars(S, L)}, file(Ls).
 file([]) --> eos.
@@ -24,7 +23,7 @@ line_patternlength(Line, Length) :-
     length(Pattern, Length).
 
 main :-
-    phrase_from_file(file(Lines), 'input.txt'), % needs \n at the end
+    file_charlines('input.txt', Lines),
     maplist(line_patternlength, Lines, Lengths),
     sumlist(Lengths, Sum),
     write(sum:Sum),nl,
