@@ -113,17 +113,3 @@ main :-
 
 :- main.
 :- halt.
-
-% 34,3 is not right answer
-
-
-
-% The light with ID 1 goes at coordinates 47,30.
-% The light with ID 2 goes at coordinates 29,59.
-% The light with ID 3 goes at coordinates 56,35.
-% After flipping and rotating the grid appropriately to line up those lights at the necessary positions, the lighting system is correctly oriented.
-
-% In the above example, if you were to instead place the light with ID 1 at 11,20, place the light with ID 2 at 10,22, and place the light with ID 3 at 12,20, then the light with ID 7 would end up at coordinates 12,22. (This example uses much smaller coordinates for light IDs 1, 2, and 3 because it unfolds into a much smaller shape than your actual input. Your actual input should use the three coordinates in the list above.)
-
-% Once the lighting system is correctly positioned, what are the coordinates of the light with ID 2026?
-    
